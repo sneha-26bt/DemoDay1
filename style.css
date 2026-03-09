@@ -1,0 +1,108 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#020617;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#38bdf8;
+color:black;
+cursor:pointer;
+border-radius:5px;
+}
+
+#services{
+padding:80px;
+text-align:center;
+background:#020617;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+width:250px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+#contact{
+padding:80px;
+text-align:center;
+}
+
+#contact input,
+#contact textarea{
+display:block;
+margin:10px auto;
+padding:10px;
+width:300px;
+border:none;
+border-radius:5px;
+}
+
+#contact button{
+padding:10px 20px;
+background:#38bdf8;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+}
